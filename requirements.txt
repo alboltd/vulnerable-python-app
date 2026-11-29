@@ -166,7 +166,7 @@ selenium==3.141.0
 
 # More HTTP clients
 h2==4.0.0
-hpack==4.0.0
+hpack==4.2.0
 hyperframe==6.0.0
 
 # Database and ORM packages
