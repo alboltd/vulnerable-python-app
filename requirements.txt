@@ -138,7 +138,7 @@ tornado==6.1
 pika==1.2.0
 
 # Old versions of popular packages
-markdown==3.3.4
+markdown==3.8.1
 mistune==0.8.4
 bleach==3.3.1
 webencodings==0.5.1
