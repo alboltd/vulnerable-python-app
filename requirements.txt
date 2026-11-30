@@ -140,7 +140,7 @@ pika==1.2.0
 # Old versions of popular packages
 markdown==3.3.4
 mistune==0.8.4
-bleach==3.3.1
+bleach==6.4.0
 webencodings==0.5.1
 
 # Time libraries
