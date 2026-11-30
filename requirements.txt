@@ -305,7 +305,7 @@ nltk==3.10.3
 # sympy==1.8  # Large, not many CVEs
 cloudpickle==1.6.0
 # numba==0.53.1  # Native deps
-tqdm==4.61.2
+tqdm==4.66.3
 
 # More pure Python packages with CVEs
 phonenumbers==8.12.28
